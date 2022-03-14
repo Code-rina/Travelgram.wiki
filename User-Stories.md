@@ -25,7 +25,7 @@ _**Acceptance Criteria**_
 * A demo user login button is clearly visible on both the /signup and /sign-in pages.
 
 
-##Posts
+## Posts
 As a signed in user, I want to be able to use the posts feature to see other people posts as well as create, edit and delete my own posts.
 
 
