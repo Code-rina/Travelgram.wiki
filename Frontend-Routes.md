@@ -21,5 +21,14 @@
 ### Posts
 #### Route: GET ```/posts/:postId```
 #### Route: POST ```/posts/:postId```
+#### Route: PUT ```/posts/:postId```
+#### Route: DELETE ```/posts/:postId```
 * Page with the specific post displayed
+
+### Comments
+#### Route: GET ```/comments/:commentId```
+#### Route: POST ```/comments/:commentId```
+#### Route: PUT ```/comments/:commentId```
+#### Route: DELETE ```/comments/:commentId```
+* Page with the comments displayed
 
