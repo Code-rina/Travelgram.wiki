@@ -1,5 +1,5 @@
 ## Login/Splash Page
-![Screen Shot 2022-03-14 at 7 28 13 PM](https://user-images.githubusercontent.com/87352324/158293784-12f920b2-a7f4-42a2-852c-19700ff000fa.png)
+![Screen Shot 2022-03-14 at 7 29 51 PM](https://user-images.githubusercontent.com/87352324/158293986-b9479ad8-8dbb-418b-820c-fb82d57f0599.png)
 
 ## Sign Up Page
 ![Screen Shot 2022-03-14 at 7 24 55 PM](https://user-images.githubusercontent.com/87352324/158293462-8c195fac-8073-482b-b296-8ba498cd70ab.png)
