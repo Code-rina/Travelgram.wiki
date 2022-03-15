@@ -16,11 +16,4 @@
 #### Route: ```/users/:userId```
 * Profile page with image and user information including the user posts
 
-### Posts
-#### Route: ```/posts/:postId```
-* Page with the specific post displayed
-
-### Comments
-#### Route: ```/comments/:commentId```
-* Page with the comments displayed
 
