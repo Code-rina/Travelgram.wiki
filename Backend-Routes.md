@@ -2,23 +2,26 @@
 [GET] ```/api/posts``` 
 * Route to get all posts
 
-[POST] ```/api/posts```
+[GET] ```/api/posts/:postId``` 
+* Route to get one post
+
+[POST] ```/api/posts/addpost```
 * Route to add a post
 
-[PUT] ```/api/posts/:postId```
+[PUT] ```/api/posts/editpost/:postId```
 * Route to edit a post
 
-[DELETE] ```/api/posts/:postId```
+[DELETE] ```/api/posts/deletepost/:postId```
 * Route to delete a post
 
 ## Comments
-[POST] ```/api/comments```
+[POST] ```/api/addcomment```
 * Route for adding a comment
 
-[PUT] ```/api/comments/:commentId```
+[PUT] ```/api/editcomment/:commentId```
 * Route for editing a comment
 
-[DELETE] ```/api/comments/:commentId```
+[DELETE] ```/api/deletecomment/:commentId```
 * Route for removing a comment
 
 ## Likes (Bonus)
