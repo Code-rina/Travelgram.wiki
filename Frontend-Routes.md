@@ -4,16 +4,16 @@
 * Upon successfully login in, user will be redirected to ```/```.
 
 ### Sign Up
-#### Route: ```/signup```
-* If user does not have an account, they would sign up here using the sign up form.
+#### Route: ```/login```
+* If user does not have an account, they would sign up on the /login page. Upon clicking signup, signup modal will open.
 * Upon successfully signing up, user will be redirected to ```/```.
 
-### Home
+### Home/all posts page
 #### Route:  ```/```
-* For authorized users, this page displays users posts and comments.
+* For authorized users, this page displays users posts. User can click on the specific post to be redirected to post detail page.
 
-### Users
-#### Route: ```/users/:userId```
-* Profile page with image and user information including the user posts
+### Post detail page
+#### Route: ```/posts/:postId```
+* For authorized users, this page displays detailed post with all the comments for the specific post as well. 
 
 
