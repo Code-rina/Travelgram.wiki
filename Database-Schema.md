@@ -1,5 +1,5 @@
 ## Current DB Schema
-![Screen Shot 2022-03-15 at 11 26 36 AM](https://user-images.githubusercontent.com/87352324/158446496-7b91d92d-4ead-488a-8efb-475a1792894b.png)
+![Screen Shot 2022-03-23 at 11 39 57 AM](https://user-images.githubusercontent.com/87352324/159772470-8bdd502f-45a1-4835-9c0d-18f35db3efe7.png)
 
 
 ## Future DB Schema with Bonus Features
