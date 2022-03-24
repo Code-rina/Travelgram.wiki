@@ -16,4 +16,9 @@
 #### Route: ```/posts/:postId```
 * For authorized users, this page displays detailed post with all the comments for the specific post as well. 
 
+### User Profile page
+#### Route: ```/users/:userId```
+* For authorized users, this page displays users profile page including their name, username, email and posts they have made so far. The posts are clickable and take user to post detail page. 
+
+
 
